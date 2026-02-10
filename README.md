@@ -4,6 +4,8 @@ This project is a **shot detection system for broadcast basketball clips**.
 It detects ball possession, release, and shot events using **YOLO-based object detection and pose estimation**.
 
 ---
+<img width="1272" height="702" alt="posa_tiro" src="https://github.com/user-attachments/assets/d10f682c-bbe7-4597-a2e1-217fdce6711e" /> <img width="1275" height="712" alt="tiro rilevato" src="https://github.com/user-attachments/assets/9bb044ef-1b30-4b76-b9da-f46802281a8d" />
+
 
 
 ## Python Version
